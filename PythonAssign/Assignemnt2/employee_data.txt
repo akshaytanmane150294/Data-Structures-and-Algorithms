@@ -1,0 +1,6 @@
+Adam,Ames,111452,45,17.50
+Sally,Sims,111657,35,22.75
+Mark,Manning,111932,52,16.50
+Cindy,Carson,1117,48,18.50
+Jim,Jacobs,111873,30,25
+Alice,Andrews,11262,60,19.50

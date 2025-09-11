@@ -1,0 +1,4 @@
+12341	Bill	Baker	Manager	45	27.50	2.0
+12342	Sally	Simpson	Sales	52	21.75	1.4
+12343	Jim	Jacobs	HR	37	19.50	1.5
+12344	Cindy	Corman	Sales	54	18.50	1.4

@@ -1,0 +1,6 @@
+12341,Bill,Baker,CS,45,3.5
+12342,Sally,Simpson,Math,52,3.8
+12343,Jim,Jacob,EE,37,2.8
+12344,Cindy,Corman,CS,54,3.1
+12345,Mark,Mathews,Math,73,3.3
+12346,Jill,Johnson,EE,81,3.6
