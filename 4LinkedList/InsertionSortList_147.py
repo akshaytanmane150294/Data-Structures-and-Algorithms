@@ -15,6 +15,7 @@ class LinkedList:
         if self.head is None:
             self.head = new_data
             return
+        
         last = self.head
         while last.next:
             last = last.next

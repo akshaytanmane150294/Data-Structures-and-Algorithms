@@ -2,5 +2,10 @@
   "files.associations": {
     "ostream": "cpp",
     "iostream": "cpp"
-  }
+  },
+  "[cpp]": {
+    "editor.defaultFormatter": "ms-vscode.cpptools",
+    "editor.formatOnSave": true
+  },
+  "C_Cpp.formatting": "clangFormat"
 }

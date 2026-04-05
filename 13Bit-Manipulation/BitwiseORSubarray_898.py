@@ -1,4 +1,6 @@
 
+import cProfile
+
 
 def bitwiseORSubarray(arr):
     n = len(arr)
@@ -15,4 +17,5 @@ def bitwiseORSubarray(arr):
     return len(res)
 
 
+cProfile.run('bitwiseORSubarray([1, 2, 4])')
 print(bitwiseORSubarray([1, 2, 4]))

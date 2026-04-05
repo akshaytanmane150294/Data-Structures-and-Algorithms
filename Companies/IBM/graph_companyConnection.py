@@ -36,7 +36,7 @@ company = 1
 import heapq
 def graphCompanyCollectionspq(network_nodes,network_from,network_to,company):
     graph = collections.defaultdict(list)
-    for u,v in zip(network_from,network_to):
+    for u,v in zip(network_from, network_to):
         graph[u].append(v)
         graph[v].append(u)
     

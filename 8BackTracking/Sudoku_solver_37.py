@@ -1,18 +1,22 @@
 
 def isValid(board, row, col, dig):
-    # Horizontally
+    #  Vertically
     for j in range(len(board)):
         if board[row][j] == dig:
             return False
 
-    # Vertically
+    # Horizontally
     for k in range(len(board)):
         if board[k][col] == dig:
             return False
 
     # Grid
-    srow = (row//3)*3
-    scol = (col//3)*3
+    
+    # srow = row - row % 3
+    # scol = col - col % 3
+    
+    srow = (row//3)* 3
+    scol = (col//3)* 3
     for i in range(srow, srow+3):
         for j in range(scol, scol+3):
             if board[i][j] == dig:

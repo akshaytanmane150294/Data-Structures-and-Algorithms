@@ -17,6 +17,6 @@ def findMissingAndRepeatedValues(grid):
             
         elif freq[num] == 2:
             repeated = num
-    return [repeated,missing]
+    return [repeated, missing]
 
 print(findMissingAndRepeatedValues( [[1,3],[2,2]]))

@@ -1,7 +1,5 @@
 
 import bisect
-
-
 def upperBound(matrix, target):
     flattned = [element for row in matrix for element in row]
 

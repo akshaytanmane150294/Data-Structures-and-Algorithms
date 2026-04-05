@@ -15,7 +15,7 @@ int main()
             break;
         }
     }
-    if (isPrime == true)
+    if  (isPrime == true)
     {
         cout << "This is prime number:" << n;
     }

@@ -11,7 +11,6 @@ def majorityElement(nums):
         count += (1 if num==candidate else -1)
     return candidate
 
-
 print(majorityElement([3,2,3,4,2,4,5,3,2,4,3]))
 
 class Solution:
